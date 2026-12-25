@@ -1,0 +1,154 @@
+*{
+   margin: 0;
+   padding : 0;
+   box-sizing: border-box;
+   font-family :'Times New Roman', Times, serif;
+
+}
+
+body{
+
+    background-color: rgb(73, 135, 196);
+     color: white;
+     display: flex;
+     height: 100vh;
+     justify-content: center;
+     align-items: center;
+
+}
+  h1{
+    color: #cdcd08;
+    text-shadow: 2px 2px 2px black ;
+  }
+
+.container{
+
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    background-color: rgb(114, 130, 130);  
+    padding: 20px; 
+    border-radius: 20px;   
+    width: 50%;
+    max-width:600px ;
+    border: 3px solid black;
+     box-shadow: 6px 6px 10px rgba(6, 6, 6, 0.858);
+}
+
+.user_container{
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: start;
+}
+
+.user-input-container{
+        display: flex;
+        justify-content: space-between;
+}
+
+#user-input{
+    width:70% ;
+    padding: 0.4rem;
+    border-radius: 5px;
+    border: 3px solid black;
+     box-shadow: 4px 6px 8px rgba(6, 6, 6, 0.858);
+
+}
+
+#search-button{
+   
+    padding: 0.4rem;
+    padding-left: 10px;
+    padding-right: 10px;
+    border-radius: 5px;
+    border: 3px solid black;
+       box-shadow: 4px 6px 8px rgba(6, 6, 6, 0.858);
+     
+} 
+
+.circle{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 4px solid rgb(28, 117, 205);
+    position: relative ;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    color: white;
+    font-weight: 700;
+
+background: conic-gradient(
+    #299f5d var(--progress-degree, 0%),
+    #283a2e 0%
+);
+
+}
+
+#c1{
+    background: conic-gradient(
+    #1d5fe2 var(--progress-degree, 0%),
+    #232423 0%
+);
+
+  border: 4px solid rgb(28, 117, 205);
+}
+
+#c2{
+    background: conic-gradient(
+    #c8d834 var(--progress-degree, 0%),
+    #232423 0%
+);
+
+  border: 4px solid rgb(211, 226, 38);
+}
+
+
+#c3{
+    background: conic-gradient(
+    #e31a1a var(--progress-degree, 0%),
+      #232423 0%
+);
+
+  border: 4px solid rgb(216, 44, 44);
+}
+
+
+
+
+.circle span{
+    position: relative ;
+    z-index :2 ;
+}
+
+.progress{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    gap: 10px;
+    flex-wrap: wrap;
+
+}
+
+
+.progress-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.progress-item p {
+    display: none;
+}
+
+.progress.searched .progress-item p {
+    display: block;
+    border: 4px solid black;
+    border-radius: 5px;
+    width: 80px;
+    text-align: center;
+}
